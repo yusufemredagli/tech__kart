@@ -1,17 +1,45 @@
-# tech_kart
+# TechKart - Mini Katalog Uygulaması
 
-A new Flutter project.
+TechKart, Flutter ile geliştirilmiş bir mini katalog uygulamasıdır.  
+Bu proje eğitim amaçlı hazırlanmıştır ve temel Flutter konularını uygulamalı şekilde göstermek için geliştirilmiştir.
 
-## Getting Started
+## Proje Özeti
 
-This project is a starting point for a Flutter application.
+Uygulama içerisinde:
 
-A few resources to get you started if this is your first Flutter project:
+- Ana sayfada ürünler listelenir
+- Ürünler kart yapısında gösterilir
+- Kategoriye göre filtreleme yapılabilir
+- Arama kutusu ile ürün arama yapılabilir
+- Ürün detay sayfasına geçiş yapılabilir
+- Favorilere ekleme işlemi yapılabilir
+- Sepete ürün ekleme ve sepet yönetimi yapılabilir
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Kullanılan Teknolojiler
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- material.dart
+
+## Kullanılan Yapılar
+
+- Stateless Widget
+- Stateful Widget
+- Navigator
+- Named Route
+- Route Arguments
+- GridView
+- ListView
+- JSON simülasyonu
+- fromJson / toJson
+- Basit state yönetimi
+
+## Proje Klasör Yapısı
+
+```text
+lib/
+├── data/
+├── models/
+├── screens/
+├── widgets/
+└── main.dart
